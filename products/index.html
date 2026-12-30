@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Search — Thomasnet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/ds-tokens.css" />
+  <link rel="stylesheet" href="../css/home.css" />
+  <link rel="stylesheet" href="../css/suggest.css?v=two-tiles3" />
+  <link rel="stylesheet" href="../css/products.css" />
+</head>
+<body>
+  <header class="srp-top">
+    <a class="srp-top__brand" href="../" aria-label="Thomas home">
+      <img src="../assets/thomas-logo-ds.svg" alt="Thomas" width="132" height="32" />
+    </a>
+    <div class="site-search">
+      <form id="srp-search-form" class="site-search__bar" role="search" autocomplete="off">
+        <label class="sr-only" for="srp-search-input">Search</label>
+        <input id="srp-search-input" type="search" placeholder="Discover suppliers by product, capability, services, and more..." aria-autocomplete="list" aria-controls="srp-suggest" aria-expanded="false" role="combobox" />
+        <button class="site-search__submit" type="submit" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+            <path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </form>
+      <div id="srp-suggest" class="site-search__suggest hero-search__suggest" role="listbox" aria-label="Search suggestions" hidden></div>
+    </div>
+    <a class="btn btn--primary btn--pill btn--sm" href="../">Sign Up</a>
+  </header>
+
+  <section class="srp-heading">
+    <p class="srp-kicker" id="srp-kicker"></p>
+    <h1 id="srp-title">Search</h1>
+    <p class="srp-counts" id="srp-counts"></p>
+    <div class="srp-tabs" role="tablist" aria-label="Search results">
+      <button class="srp-tab" id="tab-products" type="button" role="tab" aria-selected="true" aria-controls="panel-products" data-tab="products">Products <span id="tab-product-count"></span></button>
+      <button class="srp-tab" id="tab-suppliers" type="button" role="tab" aria-selected="false" aria-controls="panel-suppliers" data-tab="suppliers">Discover Suppliers <span id="tab-supplier-count"></span></button>
+    </div>
+  </section>
+
+  <section class="spec-bar" id="spec-bar" aria-label="Product spec filters">
+    <p class="spec-bar__label">Filter by spec</p>
+    <div class="spec-bar__chips" id="spec-chips"></div>
+  </section>
+
+  <main>
+    <div id="panel-products" role="tabpanel" aria-labelledby="tab-products">
+      <div class="product-grid" id="product-grid"></div>
+    </div>
+    <div id="panel-suppliers" role="tabpanel" aria-labelledby="tab-suppliers" hidden>
+      <div class="supplier-list" id="supplier-list"></div>
+    </div>
+  </main>
+
+  <div class="compare-bar" id="compare-bar" hidden>
+    <p id="compare-label">Select 2 products to compare</p>
+    <button class="btn btn--primary btn--pill btn--sm" type="button" id="compare-open" disabled>Compare</button>
+    <button class="btn btn--outline btn--pill btn--sm" type="button" id="compare-clear">Clear</button>
+  </div>
+
+  <div class="sheet" id="detail-sheet" hidden>
+    <div class="sheet__overlay" data-close="detail-sheet"></div>
+    <aside class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button class="sheet__close" type="button" data-close="detail-sheet" aria-label="Close">×</button>
+      <p class="sheet__kicker">Product</p>
+      <h2 id="detail-title"></h2>
+      <p class="sheet__supplier" id="detail-supplier"></p>
+      <dl id="detail-specs"></dl>
+      <button class="btn btn--primary btn--lg" type="button" id="detail-contact">Contact supplier</button>
+    </aside>
+  </div>
+
+  <div class="sheet" id="compare-sheet" hidden>
+    <div class="sheet__overlay" data-close="compare-sheet"></div>
+    <aside class="sheet__panel sheet__panel--wide" role="dialog" aria-modal="true" aria-labelledby="compare-title">
+      <button class="sheet__close" type="button" data-close="compare-sheet" aria-label="Close">×</button>
+      <p class="sheet__kicker">Compare</p>
+      <h2 id="compare-title">Compare products</h2>
+      <div class="compare-grid" id="compare-grid"></div>
+    </aside>
+  </div>
+
+  <div class="product-intro" id="product-intro" role="dialog" aria-modal="true" aria-labelledby="product-intro-title" hidden>
+    <div class="product-intro__overlay" data-close="product-intro"></div>
+    <div class="product-intro__dialog">
+      <header class="product-intro__head">
+        <p class="product-intro__kicker">New</p>
+        <button class="product-intro__close" type="button" data-close="product-intro" aria-label="Close">×</button>
+        <h2 id="product-intro-title">Find the right product, not just the right supplier</h2>
+      </header>
+      <div class="product-intro__body">
+        <h3>Introducing Smart Product Search!</h3>
+        <p class="product-intro__lead">Search products directly and compare them side by side — all suppliers, one page.</p>
+        <ul class="product-intro__list">
+          <li><span class="product-intro__icon">⌕</span> Search thousands of products across every supplier</li>
+          <li><span class="product-intro__icon">≡</span> Filter by spec — type, bore, seal, material</li>
+          <li><span class="product-intro__icon">▥</span> Compare on one page, then go straight to the supplier</li>
+        </ul>
+        <p class="product-intro__note">Use the <strong>Discover Suppliers</strong> tab to switch back to supplier results at any time.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-intro" id="zero-intro" role="dialog" aria-modal="true" aria-labelledby="zero-title" hidden>
+    <div class="product-intro__overlay" data-close="zero-intro"></div>
+    <div class="product-intro__dialog">
+      <header class="product-intro__head product-intro__head--plain">
+        <p class="product-intro__kicker product-intro__kicker--link">Redirected from Product Search</p>
+        <button class="product-intro__close" type="button" data-close="zero-intro" aria-label="Close">×</button>
+        <h2 id="zero-title"></h2>
+      </header>
+      <div class="product-intro__body">
+        <p class="product-intro__lead" id="zero-lead"></p>
+        <div class="zero-stats">
+          <div><strong id="zero-products">0</strong><span>Product results</span></div>
+          <div><strong id="zero-suppliers">0</strong><span>Supplier results</span></div>
+        </div>
+        <ul class="product-intro__list">
+          <li><span class="product-intro__icon">i</span> <span id="zero-reason"></span></li>
+          <li><span class="product-intro__icon">✓</span> <span id="zero-help"></span></li>
+        </ul>
+        <button class="btn btn--primary btn--lg zero-cta" type="button" data-close="zero-intro">View supplier results</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="proto-dock" aria-label="Autosuggest options">
+    <p class="proto-dock__label">Autosuggest</p>
+    <button type="button" data-suggest-option="1" aria-pressed="true">Option 1</button>
+    <button type="button" data-suggest-option="2" aria-pressed="false">Option 2</button>
+    <button type="button" data-suggest-option="3" aria-pressed="false">Option 3</button>
+    <button type="button" id="open-events" aria-expanded="false" aria-controls="event-log">Segment events <span class="event-count" id="event-count">0</span></button>
+  </div>
+  <aside class="event-log" id="event-log" hidden>
+    <header class="event-log__head">
+      <div>
+        <p class="event-log__kicker">Segment</p>
+        <h2>Search autosuggest events</h2>
+      </div>
+      <button type="button" id="close-events" aria-label="Close event log">×</button>
+    </header>
+    <ol id="event-log-list"></ol>
+  </aside>
+
+  <script src="../js/catalog.js?v=two-tiles3"></script>
+  <script src="../js/analytics.js?v=two-tiles3"></script>
+  <script src="../js/suggest.js?v=two-tiles3"></script>
+  <script src="../js/products.js?v=two-tiles3"></script>
+</body>
+</html>

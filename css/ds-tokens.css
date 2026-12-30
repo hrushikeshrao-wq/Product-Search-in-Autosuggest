@@ -1,0 +1,91 @@
+/**
+ * Thomas Design System tokens adapted for the static homepage prototype.
+ * Source: thomas-design-system-2026/packages/ui (tokens + globals.css)
+ * Brand: #0E6AED · Display: Canela Deck · Body/h2–h6: Open Sans
+ */
+:root {
+  /* Semantic (hex companions for marketing surfaces) */
+  --ds-background: #fafafa;
+  --ds-foreground: #092c47;
+  --ds-card: #ffffff;
+  --ds-muted: #f3f5f7;
+  --ds-muted-foreground: #55646d;
+  --ds-border: #e2e6ea;
+  --ds-primary: #0e6aed;
+  --ds-primary-foreground: #ffffff;
+  --ds-primary-hover: #1a5ade;
+  --ds-primary-active: #2437bf;
+  --ds-brand: #0e6aed;
+  --ds-brand-muted: #e6f0fd;
+  --ds-background-invert: #092c47;
+  --ds-ring: #0e6aed;
+
+  /* Radius (DS --radius = 0.625rem) */
+  --ds-radius: 0.625rem;
+  --ds-radius-sm: 0.375rem;
+  --ds-radius-md: 0.5rem;
+  --ds-radius-lg: 0.625rem;
+  --ds-radius-xl: 0.875rem;
+  --ds-radius-pill: 9999px;
+
+  /* Spacing */
+  --ds-page: 1.5rem;
+  --ds-section: 4rem;
+  --ds-section-lg: 6rem;
+  --ds-stack: 1rem;
+  --ds-stack-lg: 1.5rem;
+  --ds-container: 72rem;
+  --ds-container-lg: 80rem;
+
+  /* Type */
+  --ds-font-sans: "Open Sans", Helvetica, Arial, sans-serif;
+  --ds-font-heading: "Canela Deck", Georgia, "Times New Roman", serif;
+
+  /* Shadows */
+  --ds-shadow-sm: 0 1px 3px 0 rgba(9, 44, 71, 0.06), 0 1px 2px -1px rgba(9, 44, 71, 0.06);
+  --ds-shadow-md: 0 4px 6px -1px rgba(9, 44, 71, 0.07), 0 2px 4px -2px rgba(9, 44, 71, 0.05);
+  --ds-shadow-lg: 0 10px 15px -3px rgba(9, 44, 71, 0.08), 0 4px 6px -4px rgba(9, 44, 71, 0.04);
+  --ds-shadow-brand: 0 4px 14px 0 rgba(14, 106, 237, 0.25);
+
+  /* Z-index */
+  --ds-z-dropdown: 50;
+  --ds-z-sticky: 100;
+  --ds-z-overlay: 200;
+  --ds-z-toast: 500;
+
+  /* Legacy aliases used by home.css */
+  --color-primary: var(--ds-primary);
+  --color-primary-hover: var(--ds-primary-hover);
+  --color-navy: var(--ds-background-invert);
+  --color-navy-mid: #204983;
+  --color-text: var(--ds-foreground);
+  --color-text-muted: var(--ds-muted-foreground);
+  --color-text-light: #8495a3;
+  --color-darkblue-25: #c1cad1;
+  --color-darkblue-10: #e8eef2;
+  --color-bg: var(--ds-muted);
+  --color-white: var(--ds-card);
+  --color-border: var(--ds-border);
+  --font-sans: var(--ds-font-sans);
+  --font-serif: var(--ds-font-heading);
+  --font-heading: var(--ds-font-heading);
+  --page-gutter: var(--ds-page);
+  --nav-h: 4rem;
+  --z-nav: 400;
+  --z-suggest: 200;
+  --radius-pill: var(--ds-radius-pill);
+  --radius-btn: var(--ds-radius-lg);
+  --radius-md: var(--ds-radius-md);
+  --shadow-suggest: 0 12px 40px rgba(9, 44, 71, 0.18);
+
+  /* Autosuggest — Thomasnet search dropdown */
+  --ds-suggest-text: var(--ds-foreground);
+  --ds-suggest-muted: var(--ds-muted-foreground);
+  --ds-suggest-link: var(--ds-primary);
+  --ds-suggest-border: var(--ds-border);
+  --ds-suggest-hover: var(--color-darkblue-10);
+  --ds-suggest-selected: var(--ds-brand-muted);
+  --ds-suggest-panel: var(--ds-muted);
+  --ds-suggest-icon: var(--color-darkblue-10);
+  --ds-suggest-radius: 1rem;
+}

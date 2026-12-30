@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thomasnet® - Product Sourcing and Supplier Discovery Platform - Find North American Manufacturers, Suppliers and Industrial Companies</title>
+  <meta name="description" content="Thomasnet® product sourcing and supplier discovery platform. Find North American manufacturers, suppliers and industrial companies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/ds-tokens.css" />
+  <link rel="stylesheet" href="./css/home.css" />
+  <link rel="stylesheet" href="./css/suggest.css?v=two-tiles3" />
+</head>
+<body>
+    <section class="hero" aria-label="Homepage hero">
+    <header class="navbar navbar--inverted" role="banner" data-nav-root>
+      <div class="navbar__inner">
+        <button class="navbar__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-action="toggle-mobile-menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <a class="navbar__brand" href="./" aria-label="Thomas For Industry home">
+          <img src="./assets/thomas-logo-white.svg" alt="Thomas" width="140" height="36" />
+        </a>
+
+        <ul class="navbar__links" role="menubar">
+          <li role="none">
+            <button class="nav-link" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false" data-nav-menu="nav-find">
+              Find Suppliers
+              <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg>
+            </button>
+          </li>
+          <li role="none">
+            <button class="nav-link" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false" data-nav-menu="nav-grow">
+              Grow Your Business
+              <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg>
+            </button>
+          </li>
+          <li role="none">
+            <button class="nav-link" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false" data-nav-menu="nav-insights">
+              Industry Insights
+              <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg>
+            </button>
+          </li>
+        </ul>
+
+        <div class="navbar__actions">
+          <button class="utility-link utility-link--advertise" type="button" data-toast="Advertise (prototype)">Advertise</button>
+          <button class="utility-link utility-link--claim" type="button" data-toast="Claim Your Company (prototype)">Claim Your Company</button>
+          <button class="utility-link utility-link--login" type="button" data-toast="Log In (prototype)">Log In</button>
+          <a class="btn btn--primary btn--pill btn--sm" href="./products/?q=Bearings&tab=products&source=nav">Sign Up</a>
+        </div>
+      </div>
+
+<!-- Find Suppliers megamenu -->
+    <div class="nav-mega" id="nav-find" data-nav-panel="nav-find" hidden>
+      <div class="nav-mega__inner">
+        <div class="nav-mega__grid nav-mega__grid--cards">
+          <a class="nav-mega-card" href="#" data-toast="Supplier Discovery">
+            <span class="nav-mega-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+            <span class="nav-mega-card__title">Supplier Discovery</span>
+            <span class="nav-mega-card__desc">Search 500,000+ North American suppliers by capabilities, products, and more</span>
+          </a>
+          <a class="nav-mega-card" href="#" data-toast="Browse Categories">
+            <span class="nav-mega-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            <span class="nav-mega-card__title">Browse Categories</span>
+            <span class="nav-mega-card__desc">Select from hundreds of industrial categories to refine your search</span>
+          </a>
+          <a class="nav-mega-card" href="#" data-toast="Product Catalogs">
+            <span class="nav-mega-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v14.5A2.5 2.5 0 0 1 17.5 21H6.5A2.5 2.5 0 0 1 4 18.5v-12z" stroke="currentColor" stroke-width="1.5"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+            <span class="nav-mega-card__title">Product Catalogs</span>
+            <span class="nav-mega-card__desc">Browse hundreds of supplier catalogs to find the right product for your next project</span>
+          </a>
+          <a class="nav-mega-card" href="#" data-toast="Company Directory">
+            <span class="nav-mega-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M5 21V7l7-3 7 3v14M9 21v-6h6v6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+            <span class="nav-mega-card__title">Company Directory</span>
+            <span class="nav-mega-card__desc">Search for a company by name to view their Thomasnet supplier profile</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Grow Your Business megamenu -->
+    <div class="nav-mega" id="nav-grow" data-nav-panel="nav-grow" hidden>
+      <div class="nav-mega__inner nav-mega__inner--grow">
+        <div class="nav-mega__cols">
+          <div class="nav-mega__col nav-mega__col--wide">
+            <div class="nav-mega__col-heads">
+              <h3 class="nav-mega__label">Advertise</h3>
+              <h3 class="nav-mega__label">Marketing Services</h3>
+            </div>
+            <div class="nav-mega__link-grid">
+              <a class="nav-mega-link nav-mega-link--rich" href="#" data-toast="Thomas Advertising">
+                <span class="nav-mega-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 17l6-6 4 4 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 8h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span><span class="nav-mega-link__title">Thomas Advertising</span><span class="nav-mega-link__desc">Increase your visibility, and connect with industrial buyers actively sourcing on Thomas</span></span>
+              </a>
+              <a class="nav-mega-link nav-mega-link--rich" href="#" data-toast="Full-Service Marketing">
+                <span class="nav-mega-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 12h8M12 16V8M7 21a4 4 0 0 1-4-4v-1a3 3 0 0 1 3-3h1M17 21a4 4 0 0 0 4-4v-1a3 3 0 0 0-3-3h-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                <span><span class="nav-mega-link__title">Full-Service Marketing</span><span class="nav-mega-link__desc">Learn about our full-service marketing agency, built for industrial businesses</span></span>
+              </a>
+              <a class="nav-mega-link nav-mega-link--rich" href="#" data-toast="Advertising Add-Ons">
+                <span class="nav-mega-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                <span><span class="nav-mega-link__title">Advertising Add-Ons</span><span class="nav-mega-link__desc">Get the most from your Thomas profile with Video and Showcase add-ons</span></span>
+              </a>
+              <a class="nav-mega-link nav-mega-link--rich" href="#" data-toast="Website Design & SEO">
+                <span class="nav-mega-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 20h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                <span><span class="nav-mega-link__title">Website Design &amp; SEO</span><span class="nav-mega-link__desc">Attract B2B industrial buyers with a high-performing website and content strategy</span></span>
+              </a>
+              <a class="nav-mega-link nav-mega-link--rich" href="#" data-toast="Newsletter Advertising">
+                <span class="nav-mega-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6z" stroke="currentColor" stroke-width="1.5"/><path d="M4 8l8 5 8-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span><span class="nav-mega-link__title">Newsletter Advertising</span><span class="nav-mega-link__desc">Position your brand alongside the daily go-to newsletter for manufacturing insights</span></span>
+              </a>
+              <a class="nav-mega-link nav-mega-link--rich" href="#" data-toast="Online Advertising & PPC">
+                <span class="nav-mega-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M10 10l5 3-5 3v-6z" fill="currentColor"/></svg></span>
+                <span><span class="nav-mega-link__title">Online Advertising &amp; PPC</span><span class="nav-mega-link__desc">Generate traffic from the web to the areas that matter most to your business</span></span>
+              </a>
+              <a class="nav-mega-link nav-mega-link--rich" href="#" data-toast="ROI Reporting">
+                <span class="nav-mega-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16v-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                <span><span class="nav-mega-link__title">ROI Reporting</span><span class="nav-mega-link__desc">Supplier Analytics and WebTrax provide critical insights into your advertising performance</span></span>
+              </a>
+              <a class="nav-mega-link nav-mega-link--rich" href="#" data-toast="Video & Content Creation">
+                <span class="nav-mega-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M17 10l4-2v8l-4-2v-4z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+                <span><span class="nav-mega-link__title">Video &amp; Content Creation</span><span class="nav-mega-link__desc">Boost brand awareness and customer engagement with custom video content</span></span>
+              </a>
+            </div>
+          </div>
+          <div class="nav-mega__col">
+            <h3 class="nav-mega__label">Resources</h3>
+            <div class="nav-mega__resource-grid">
+              <a class="nav-mega-link" href="#" data-toast="Resource Library"><span class="nav-mega-link__title">Resource Library</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Customer Reviews"><span class="nav-mega-link__title">Customer Reviews</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Webinars"><span class="nav-mega-link__title">Webinars</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Help Center"><span class="nav-mega-link__title">Help Center</span></a>
+              <a class="nav-mega-link" href="#" data-toast="eBooks"><span class="nav-mega-link__title">eBooks</span></a>
+              <a class="nav-mega-link" href="#" data-toast="About Thomas"><span class="nav-mega-link__title">About Thomas</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Blog"><span class="nav-mega-link__title">Blog</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Contact Us"><span class="nav-mega-link__title">Contact Us</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Thomas Sourcing Reports"><span class="nav-mega-link__title">Thomas Sourcing Reports</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Industry Update Newsletter"><span class="nav-mega-link__title">Industry Update Newsletter</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Digital Health Check"><span class="nav-mega-link__title">Digital Health Check</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Submit Press Release"><span class="nav-mega-link__title">Submit Press Release</span></a>
+              <a class="nav-mega-link" href="#" data-toast="Thomas WebTrax"><span class="nav-mega-link__title">Thomas WebTrax</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Industry Insights megamenu -->
+    <div class="nav-mega" id="nav-insights" data-nav-panel="nav-insights" hidden>
+      <div class="nav-mega__inner nav-mega__inner--insights">
+        <a class="nav-mega__promo" href="#" data-toast="2026 Manufacturing Outlook">
+          <img src="./assets/manufacturing-outlook-2026.png" alt="2026 Manufacturing Outlook" />
+        </a>
+        <div class="nav-mega__col nav-mega__col--insights">
+          <h3 class="nav-mega__label">Insights</h3>
+          <div class="nav-mega__resource-grid">
+            <a class="nav-mega-link" href="#" data-toast="Industry News"><span class="nav-mega-link__title">Industry News</span></a>
+            <a class="nav-mega-link" href="#" data-toast="Sales & Marketing"><span class="nav-mega-link__title">Sales &amp; Marketing</span></a>
+            <a class="nav-mega-link" href="#" data-toast="Technical Guides"><span class="nav-mega-link__title">Technical Guides</span></a>
+            <a class="nav-mega-link" href="#" data-toast="New Products"><span class="nav-mega-link__title">New Products</span></a>
+            <a class="nav-mega-link" href="#" data-toast="White Papers"><span class="nav-mega-link__title">White Papers</span></a>
+            <a class="nav-mega-link" href="#" data-toast="Manufacturing & Innovation"><span class="nav-mega-link__title">Manufacturing &amp; Innovation</span></a>
+            <a class="nav-mega-link" href="#" data-toast="Industry Videos"><span class="nav-mega-link__title">Industry Videos</span></a>
+            <a class="nav-mega-link" href="#" data-toast="Career & Workforce"><span class="nav-mega-link__title">Career &amp; Workforce</span></a>
+            <a class="nav-mega-link" href="#" data-toast="Engineering & Design"><span class="nav-mega-link__title">Engineering &amp; Design</span></a>
+          </div>
+        </div>
+        <div class="nav-mega__col">
+          <h3 class="nav-mega__label">Reports</h3>
+          <div class="nav-mega__reports">
+            <a class="nav-mega-link" href="#" data-toast="2026 Manufacturing Outlook"><span class="nav-mega-link__title">2026 Manufacturing Outlook</span></a>
+            <a class="nav-mega-link" href="#" data-toast="2026 Annual Sourcing Report"><span class="nav-mega-link__title">2026 Annual Sourcing Report</span></a>
+            <a class="nav-mega-link" href="#" data-toast="2026 Buyer Intent Report"><span class="nav-mega-link__title">2026 Buyer Intent Report</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    </header>
+
+<nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+    <div class="mobile-menu__section">
+      <button class="menu-item menu-item--accordion" type="button" aria-expanded="false" data-action="toggle-mobile-section" data-section="find">
+        Find Suppliers <span class="menu-item__caret" aria-hidden="true">›</span>
+      </button>
+      <div class="mobile-menu__panel" data-mobile-panel="find" hidden>
+        <a href="#" data-toast="Supplier Discovery">Supplier Discovery</a>
+        <a href="#" data-toast="Browse Categories">Browse Categories</a>
+        <a href="#" data-toast="Product Catalogs">Product Catalogs</a>
+        <a href="#" data-toast="Company Directory">Company Directory</a>
+      </div>
+    </div>
+    <div class="mobile-menu__section">
+      <button class="menu-item menu-item--accordion" type="button" aria-expanded="false" data-action="toggle-mobile-section" data-section="grow">
+        Grow Your Business <span class="menu-item__caret" aria-hidden="true">›</span>
+      </button>
+      <div class="mobile-menu__panel" data-mobile-panel="grow" hidden>
+        <p class="mobile-menu__label">Advertise</p>
+        <a href="#" data-toast="Thomas Advertising">Thomas Advertising</a>
+        <a href="#" data-toast="Advertising Add-Ons">Advertising Add-Ons</a>
+        <a href="#" data-toast="Newsletter Advertising">Newsletter Advertising</a>
+        <a href="#" data-toast="ROI Reporting">ROI Reporting</a>
+        <p class="mobile-menu__label">Marketing Services</p>
+        <a href="#" data-toast="Full-Service Marketing">Full-Service Marketing</a>
+        <a href="#" data-toast="Website Design & SEO">Website Design &amp; SEO</a>
+        <a href="#" data-toast="Online Advertising & PPC">Online Advertising &amp; PPC</a>
+        <a href="#" data-toast="Video & Content Creation">Video &amp; Content Creation</a>
+        <p class="mobile-menu__label">Resources</p>
+        <a href="#" data-toast="Resource Library">Resource Library</a>
+        <a href="#" data-toast="Help Center">Help Center</a>
+        <a href="#" data-toast="About Thomas">About Thomas</a>
+        <a href="#" data-toast="Contact Us">Contact Us</a>
+      </div>
+    </div>
+    <div class="mobile-menu__section">
+      <button class="menu-item menu-item--accordion" type="button" aria-expanded="false" data-action="toggle-mobile-section" data-section="insights">
+        Industry Insights <span class="menu-item__caret" aria-hidden="true">›</span>
+      </button>
+      <div class="mobile-menu__panel" data-mobile-panel="insights" hidden>
+        <a href="#" data-toast="Industry News">Industry News</a>
+        <a href="#" data-toast="Technical Guides">Technical Guides</a>
+        <a href="#" data-toast="White Papers">White Papers</a>
+        <a href="#" data-toast="Industry Videos">Industry Videos</a>
+        <a href="#" data-toast="Engineering & Design">Engineering &amp; Design</a>
+        <a href="#" data-toast="Sales & Marketing">Sales &amp; Marketing</a>
+        <a href="#" data-toast="New Products">New Products</a>
+        <a href="#" data-toast="Manufacturing & Innovation">Manufacturing &amp; Innovation</a>
+        <a href="#" data-toast="Career & Workforce">Career &amp; Workforce</a>
+        <p class="mobile-menu__label">Reports</p>
+        <a href="#" data-toast="2026 Manufacturing Outlook">2026 Manufacturing Outlook</a>
+        <a href="#" data-toast="2026 Annual Sourcing Report">2026 Annual Sourcing Report</a>
+        <a href="#" data-toast="2026 Buyer Intent Report">2026 Buyer Intent Report</a>
+      </div>
+    </div>
+    <button class="menu-item" type="button" data-toast="Advertise">Advertise</button>
+    <button class="menu-item" type="button" data-toast="Claim Your Company">Claim Your Company</button>
+    <button class="menu-item" type="button" data-toast="Log In">Log In</button>
+  </nav>
+
+    <div class="hero__content">
+      <a class="hero__announce" href="#">
+        <span class="hero__announce-badge">New</span>
+        Grow your business with Thomas Advertising →
+      </a>
+
+      <h1 class="hero__title">Start with the search made for industry.</h1>
+
+      <div class="hero-search">
+        <form id="home-search-form" class="hero-search__bar" role="search" autocomplete="off">
+          <div class="hero-search__field">
+            <label class="sr-only" for="home-search-input">Search</label>
+            <input
+              id="home-search-input"
+              type="search"
+              placeholder="Discover suppliers by product, capability, services, and more..."
+              aria-autocomplete="list"
+              aria-controls="home-suggest"
+              aria-expanded="false"
+              role="combobox"
+            />
+            <button class="hero-search__clear" type="button" data-clear-search hidden aria-label="Clear search">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+          <button class="hero-search__submit" type="submit" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </form>
+        <div id="home-suggest" class="hero-search__suggest" role="listbox" aria-label="Search suggestions" hidden></div>
+      </div>
+
+      <div class="hero__popular" data-testid="search-recommendations">
+        <p class="hero__popular-label">Quick search by popular categories, capabilities, and industries</p>
+        <button class="hero__chip" type="button" data-quick-search="Die-Cut Components for Automotive Fuel Systems">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Die-Cut Components for Automotive Fuel Systems</span>
+        </button>
+        <button class="hero__chip" type="button" data-quick-search="Stainless Steel Drain Pans">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Stainless Steel Drain Pans</span>
+        </button>
+        <button class="hero__chip" type="button" data-quick-search="Zinc-Plated Washers for Outdoor Industrial Applications">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Zinc-Plated Washers for Outdoor Industrial Applications</span>
+        </button>
+        <button class="hero__chip" type="button" data-quick-search="Flexible Foam Components for Vibration Dampening">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Flexible Foam Components for Vibration Dampening</span>
+        </button>
+        <button class="hero__chip" type="button" data-quick-search="Frozen Food Packaging">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Frozen Food Packaging</span>
+        </button>
+        <button class="hero__chip" type="button" data-quick-search="cGMP Certified Private Label Collagen Protein">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>cGMP Certified Private Label Collagen Protein</span>
+        </button>
+        <button class="hero__chip" type="button" data-quick-search="Anti-Fracture Flooring Membranes">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Anti-Fracture Flooring Membranes</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="showcase">
+    <div class="showcase__inner">
+      <h2 class="showcase__title">For 125+ years, Thomas has connected buyers with trusted suppliers</h2>
+
+      <div class="showcase-row">
+        <div class="showcase-row__copy">
+          <span class="pill">For Buyers</span>
+          <h3>We have every supplier – and the one you're looking for</h3>
+          <ul>
+            <li>Comprehensive network of 500,000+ trusted Suppliers</li>
+            <li>Filter by certifications, capabilities, services, and more</li>
+            <li>Build complete shortlists you can trust</li>
+            <li>Source locally or across North America, wherever it matters most</li>
+          </ul>
+          <a class="btn btn--primary btn--lg" href="./products/?q=Bearings&tab=suppliers&source=shortlist">Create a Shortlist</a>
+        </div>
+        <div class="showcase-row__media">
+          <img src="./assets/buyer-brown.png" alt="Buyers" width="720" height="490" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="showcase-row showcase-row--reverse">
+        <div class="showcase-row__copy">
+          <span class="pill">For Suppliers</span>
+          <h3>Show up where serious sourcing starts</h3>
+          <ul>
+            <li>Match your capabilities to high-intent RFQs</li>
+            <li>Select relevant categories to target</li>
+            <li>Pick a monthly budget that fits your needs</li>
+            <li>Pay only when potential buyers engage with your profile</li>
+          </ul>
+          <a class="btn btn--primary btn--lg" href="#">Try Advertising</a>
+        </div>
+        <div class="showcase-row__media">
+          <img src="./assets/supplier-green.png" alt="Suppliers" width="720" height="490" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="companies">
+    <div class="companies__inner">
+      <h2 class="companies__title">Join North America's Top Companies Actively Sourcing on the Thomas Network</h2>
+      <div class="companies__logos">
+        <img src="./assets/logo-boeing.svg" alt="Boeing" />
+        <img src="./assets/logo-3m.svg" alt="3M" />
+        <img src="./assets/logo-gd.svg" alt="General Dynamics" />
+        <img src="./assets/logo-nasa.svg" alt="Nasa" />
+        <img src="./assets/logo-kraft.svg" alt="Kraft" />
+        <img src="./assets/logo-rockwell.svg" alt="Rockwell Collins" />
+      </div>
+      <a class="btn btn--primary btn--lg" href="#">Claim Your Company Profile</a>
+    </div>
+  </section>
+
+  <section class="insights">
+    <div class="insights__inner">
+      <h2 class="insights__title">Latest Insights</h2>
+      <div class="insights__grid">
+        <article class="insight-feature">
+          <div class="insight-feature__img">
+            <img src="./assets/insight-1.jpg" alt="Dassault Aviation Completes Falcon 10X Maiden Flight (Video)" loading="lazy" />
+          </div>
+          <p class="insight-cat">Engineering &amp; Design</p>
+          <h3><a href="#">Dassault Aviation Completes Falcon 10X Maiden Flight (Video)</a></h3>
+          <p>Dassault Aviation’s Falcon 10X completes its maiden flight, featuring Rolls-Royce engines, a 7,500 nm range, and the widest cabin in its class.</p>
+        </article>
+        <div class="insight-list">
+          <article class="insight-card">
+            <div class="insight-card__img"><img src="./assets/insight-2.jpg" alt="" loading="lazy" /></div>
+            <p class="insight-cat">Engineering &amp; Design</p>
+            <h3><a href="#">Deep-Sea Autonomous Vehicle Maps Seafloor at 20,000 Feet</a></h3>
+          </article>
+          <article class="insight-card">
+            <div class="insight-card__img"><img src="./assets/insight-3.jpg" alt="" loading="lazy" /></div>
+            <p class="insight-cat">Manufacturing &amp; Innovation</p>
+            <h3><a href="#">Rivian Updates 2027 R1S and R1T Models With New Trims</a></h3>
+          </article>
+          <article class="insight-card">
+            <div class="insight-card__img"><img src="./assets/insight-4.jpg" alt="" loading="lazy" /></div>
+            <p class="insight-cat">Manufacturing &amp; Innovation</p>
+            <h3><a href="#">Apple Launches Advanced Manufacturing Center in Texas</a></h3>
+          </article>
+          <article class="insight-card">
+            <div class="insight-card__img"><img src="./assets/insight-5.jpg" alt="" loading="lazy" /></div>
+            <p class="insight-cat">Manufacturing &amp; Innovation</p>
+            <h3><a href="#">Ford to Increase US Lincoln Production Starting in 2030</a></h3>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-band">
+    <div class="about-band__inner">
+      <div>
+        <h2>For Industry. For 125+ Years.</h2>
+        <p>Thomas connects buyers and suppliers to inform strategic decision-making, build supply chains and grow businesses.</p>
+      </div>
+      <a class="btn btn--white btn--lg" href="#">Learn More About Us</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div>
+        <h3>For Buyers</h3>
+        <a href="./products/?q=Bearings&tab=suppliers&source=footer">Supplier Discovery</a>
+        <a href="./products/?q=Bearings&tab=products&source=footer">Product Catalogs</a>
+        <a href="#">Instant Quotes</a>
+      </div>
+      <div>
+        <h3>Industry Insights</h3>
+        <a href="#">Topics</a>
+        <a href="#">Guides</a>
+        <a href="#">White Papers</a>
+        <a href="#">Certification Glossary</a>
+        <a href="#">Subscribe</a>
+      </div>
+      <div>
+        <h3>For Business</h3>
+        <a href="#">Advertise</a>
+        <a href="#">Content &amp; Data Services</a>
+        <a href="#">Marketing Services</a>
+        <a href="#">Thomasnet Reviews</a>
+        <a href="#">Claim Your Company Profile</a>
+        <a href="#">Thomas Analytics</a>
+        <a href="#">Events &amp; Webinars</a>
+      </div>
+      <div>
+        <h3>About</h3>
+        <a href="#">Thomas Brand Center</a>
+        <a href="#">Careers</a>
+        <a href="#">Press Room</a>
+        <a href="#">Sign Up</a>
+        <a href="#">Sign In</a>
+        <a href="#">Contact</a>
+        <a href="#">Help Center</a>
+      </div>
+    </div>
+    <p class="site-footer__legal">
+      Copyright© 2026 Thomas Publishing Company. All Rights Reserved. See
+      <a href="#">Terms and Conditions</a>,
+      <a href="#">Privacy Statement</a> and
+      <a href="#">California Do Not Track Notice</a>.
+      Website Last Modified August 15, 2026.
+      Thomas Register® and Thomas Regional® are part of Thomasnet.com.
+      Thomasnet Is A Registered Trademark Of Thomas Publishing Company.
+    </p>
+  </footer>
+
+  <!-- scope menu stub kept for JS compatibility (hidden; live homepage uses All search) -->
+  <div hidden>
+    <button id="home-scope-btn" type="button" aria-expanded="false"></button>
+    <span id="home-scope-label">All</span>
+    <div id="home-scope-menu" hidden></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="proto-dock" aria-label="Autosuggest options">
+    <p class="proto-dock__label">Autosuggest</p>
+    <button type="button" data-suggest-option="1" aria-pressed="true">Option 1</button>
+    <button type="button" data-suggest-option="2" aria-pressed="false">Option 2</button>
+    <button type="button" data-suggest-option="3" aria-pressed="false">Option 3</button>
+    <button type="button" id="open-events" aria-expanded="false" aria-controls="event-log">Segment events <span class="event-count" id="event-count">0</span></button>
+  </div>
+  <aside class="event-log" id="event-log" hidden>
+    <header class="event-log__head">
+      <div>
+        <p class="event-log__kicker">Segment</p>
+        <h2>Search autosuggest events</h2>
+      </div>
+      <button type="button" id="close-events" aria-label="Close event log">×</button>
+    </header>
+    <ol id="event-log-list"></ol>
+  </aside>
+
+  <script src="./js/catalog.js?v=two-tiles3"></script>
+  <script src="./js/analytics.js?v=two-tiles3"></script>
+  <script src="./js/suggest.js?v=two-tiles3"></script>
+  <script src="./js/home.js?v=two-tiles3"></script>
+</body>
+</html>
